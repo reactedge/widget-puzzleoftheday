@@ -7,7 +7,7 @@ the next puzzle. Visitors can retry a failed request.
 
 ## Run locally
 
-Check out [reactedge/puzzleoftheday](https://github.com/reactedge/puzzleoftheday)
+Check out [reactedge/widget-puzzleoftheday](https://github.com/reactedge/widget-puzzleoftheday)
 at `widgets/puzzleoftheday` inside the [ReactEdge platform](https://github.com/reactedge/platform)
 to use its shared build dependencies.
 
