@@ -1,0 +1,32 @@
+.puzzle {
+    --wine: #66000a;
+    --green: #102704;
+    --rule: #81051c;
+    container-type: inline-size;
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    background: #fff1dc url("../../public/assets/puzzleoftheday/beret.png?inline") center / 100% 100% no-repeat;
+    color: var(--wine);
+    font: bold 1rem/1 "Times New Roman", "Liberation Serif", Times, serif;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.puzzle :is(p, h2, ol, li) {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.puzzle h2 {
+    padding-top: 18.6cqi;
+    font-size: 8.45cqi;
+    -webkit-text-stroke: .11cqi;
+    line-height: 9.2cqi;
+    text-transform: uppercase;
+}
