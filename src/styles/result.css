@@ -1,0 +1,12 @@
+.puzzle .feedback {
+    padding: 1.2cqi 4cqi 2.1cqi;
+    font-size: 7cqi;
+    line-height: 7.5cqi;
+    font-style: italic;
+    text-wrap: balance;
+}
+
+.puzzle:has([data-result="correct"]) .feedback {
+    color: var(--green);
+    font-size: 5cqi;
+}
